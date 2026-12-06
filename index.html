@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Nova | Asesoría contable en México</title>
+  <meta name="description" content="Nova, asesoría contable en México: declaraciones e impuestos, facturación electrónica y alta de empresa. Pide información por WhatsApp.">
+  <meta name="theme-color" content="#0b1f3a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nova">
+  <meta property="og:description" content="Nova, asesoría contable en México: declaraciones e impuestos, facturación electrónica y alta de empresa. Pide información por WhatsApp.">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar" href="#principal">Saltar al contenido</a>
+
+  <header class="encabezado">
+    <div class="contenedor encabezado__fila">
+      <a href="#inicio" class="marca" aria-label="Nova, ir al inicio">
+        <img src="img/icono.svg" alt="" width="32" height="32">
+        <span>Nova</span>
+      </a>
+      <button class="menu-boton" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Menú principal">
+        <a href="#servicios" data-seccion="servicios">Servicios</a>
+        <a href="#contacto" data-seccion="contacto">Contacto</a>
+        <a href="#" class="boton boton--chico" data-whatsapp>Pide información por WhatsApp</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="principal">
+    <!-- SECCIÓN: inicio (siempre) -->
+    <section id="inicio" class="inicio">
+      <div class="contenedor inicio__grid">
+        <div>
+          <h1>Tus impuestos en orden, sin estrés.</h1>
+          <p class="inicio__bajada">Te ayudamos con tus impuestos, tu facturación y el alta de tu negocio, explicado con palabras simples.</p>
+          <a href="#" class="boton boton--grande" data-whatsapp>
+            <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><use href="#ico-whatsapp"/></svg>
+            Pide información por WhatsApp
+          </a>
+        </div>
+        <div class="inicio__imagen">
+          <img src="img/inicio.svg" alt="Ilustración de una declaración de impuestos presentada y gráficas de un negocio" width="520" height="440" fetchpriority="high">
+        </div>
+      </div>
+    </section>
+    <!-- FIN: inicio -->
+
+    <!-- SECCIÓN: servicios -->
+    <section id="servicios" class="seccion">
+      <div class="contenedor">
+        <div class="seccion__titulo">
+          <h2>Servicios</h2>
+        </div>
+        <div class="tarjetas">
+          <article class="tarjeta">
+            <span class="tarjeta__marca" aria-hidden="true"></span>
+            <h3>Declaraciones e impuestos</h3>
+            <p>Presentamos tus declaraciones a tiempo para que evites multas.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="tarjeta__marca" aria-hidden="true"></span>
+            <h3>Facturación electrónica</h3>
+            <p>Emitimos y revisamos tus facturas sin errores.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="tarjeta__marca" aria-hidden="true"></span>
+            <h3>Alta de empresa</h3>
+            <p>Te damos de alta en el SAT en el régimen que más te conviene.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+    <!-- FIN: servicios -->
+
+
+
+
+
+    <!-- SECCIÓN: contacto -->
+    <section id="contacto" class="seccion contacto">
+      <div class="contenedor contenedor--angosto centrado">
+        <h2>Contacto</h2>
+        <p>Escríbenos y te respondemos lo antes posible.</p>
+        <p class="contacto__numero">WhatsApp: +00 000 000 000</p>
+        <a href="#" class="boton boton--grande" data-whatsapp>
+          <svg aria-hidden="true" viewBox="0 0 24 24" width="22" height="22"><use href="#ico-whatsapp"/></svg>
+          Escríbenos por WhatsApp
+        </a>
+      </div>
+    </section>
+    <!-- FIN: contacto -->
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <p>© <span id="anio">2026</span> Nova. Todos los derechos reservados.</p>
+    </div>
+  </footer>
+
+  <a href="#" class="whatsapp-flotante" data-whatsapp aria-label="Escríbenos por WhatsApp">
+    <svg aria-hidden="true" viewBox="0 0 24 24" width="30" height="30"><use href="#ico-whatsapp"/></svg>
+  </a>
+
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="ico-whatsapp" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2Zm0 18.15c-1.48 0-2.93-.4-4.2-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.2 8.2 0 0 1-1.26-4.38c0-4.54 3.7-8.24 8.24-8.24 4.54 0 8.24 3.7 8.24 8.24 0 4.55-3.7 8.24-8.23 8.24Zm4.52-6.16c-.25-.12-1.47-.72-1.7-.81-.23-.08-.39-.12-.56.13-.17.25-.64.81-.78.97-.14.17-.29.19-.54.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.02-.38.11-.51.11-.11.25-.29.37-.43.13-.14.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.41-.42-.56-.43h-.48c-.17 0-.43.06-.66.31-.22.25-.86.85-.86 2.07 0 1.22.89 2.4 1.01 2.56.12.17 1.75 2.67 4.23 3.74.59.26 1.05.41 1.41.52.59.19 1.13.16 1.56.1.48-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.14-1.18-.06-.1-.22-.16-.47-.28Z"/>
+    </symbol>
+  </svg>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
